@@ -4,90 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Deven | Project Portfolio</title>
-    <style>
-        :root {
-            --bg-color: #0f172a;
-            --card-bg: #1e293b;
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
-            --accent-color: #38bdf8;
-        }
-        body {
-            margin: 0; padding: 0;
-            font-family: system-ui, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-primary);
-        }
-        .container {
-            max-width: 1000px;
-            margin: 0 auto;
-            padding: 4rem 2rem;
-        }
-        header { margin-bottom: 4rem; text-align: center; }
-        h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
-        .back-link { color: var(--accent-color); text-decoration: none; font-weight: bold; }
-        
-        /* Grid Layout */
-        .project-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-        
-        /* Project Cards */
-        .card {
-            background: var(--card-bg);
-            border-radius: 12px;
-            padding: 2rem;
-            transition: transform 0.2s;
-            border: 1px solid #334155;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-        .card:hover { transform: translateY(-5px); border-color: var(--accent-color); }
-        .card h2 { margin-top: 0; }
-        .card p { color: var(--text-secondary); line-height: 1.6; }
-        .btn {
-            display: inline-block;
-            margin-top: 1.5rem;
-            padding: 0.8rem 1.5rem;
-            background: var(--accent-color);
-            color: #0f172a;
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: bold;
-            text-align: center;
-        }
-    </style>
+    
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+
     <div class="container">
         <header>
             <a href="https://deven.co.in" class="back-link">← Back to Main Site</a>
             <h1>My Projects</h1>
-            <p style="color: #94a3b8;">A collection of my work in Software Engineering & Finance.</p>
+            <p class="subtitle">A collection of my work in Software Engineering & Finance.</p>
         </header>
 
         <div class="project-grid">
-            
             <div class="card">
-                <div>
-                    <h2>The FIRE</h2>
-                    <p>Financial Independence, Retire Early. A comprehensive tool/analysis for financial planning.</p>
-                </div>
-                <a href="/the-FIRE/" class="btn">View Project</a>
-            </div>
-
-            <div class="card">
-                <div>
+                <div class="card-content">
                     <h2>Stock Market Sentiment</h2>
-                    <p>Analyzing market trends using sentiment analysis algorithms.</p>
+                    <p>Analyzing market trends using sentiment analysis algorithms. Visualizes data to gauge market mood.</p>
                 </div>
                 <a href="/Stock-Market-Sentiment-Analysis/" class="btn">View Project</a>
             </div>
 
+            <div class="card">
+                <div class="card-content">
+                    <h2>The FIRE</h2>
+                    <p>Financial Independence, Retire Early. A comprehensive tool and analysis for long-term financial planning and wealth projection.</p>
+                </div>
+                <a href="/the-FIRE/" class="btn">View Project</a>
+            </div>           
+
         </div>
+
+        <footer>
+            &copy; <span id="year"></span> Deven. All rights reserved.
+        </footer>
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
