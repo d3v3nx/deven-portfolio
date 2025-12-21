@@ -1,6 +1,3 @@
 [submodule "Stock-Market-Sentiment-Analysis"]
 	path = Stock-Market-Sentiment-Analysis
 	url = https://github.com/d3v3nx/Stock-Market-Sentiment-Analysis.git
-[submodule "the-FIRE"]
-	path = the-FIRE
-	url = https://github.com/d3v3nx/the-FIRE.git
